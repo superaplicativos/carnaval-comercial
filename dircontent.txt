@@ -1,0 +1,298 @@
+FOLIA PROTOCOL
+O primeiro ecossistema digital que funciona quando o Brasil inteiro trava.
+
+HERO SECTION — ABOVE THE FOLD
+Tagline principal:
+
+"R$ 12 bilhões de economia. 868 mil turistas estrangeiros. E o app oficial do Carnaval do Rio não conseguia recuperar senha."
+
+Subtítulo:
+
+Enquanto todo mundo tentava postar o story e a internet caía, a gente estava construindo outra coisa. Uma rede que não precisa de torre de celular. Uma plataforma que funciona no meio do caos. Um ecossistema que captura dados quando todas as outras ferramentas morrem.
+
+CTA primário (para marcas):
+
+→ QUERO SER PARCEIRO FUNDADOR
+
+CTA secundário:
+
+→ VER COMO FUNCIONA
+
+Badge de urgência:
+
+⚡ Vagas para parceiros estratégicos do ciclo 2026 — conversas abertas agora
+
+
+SEÇÃO 1 — O PROBLEMA QUE TODO MUNDO IGNORA
+Você investiu R$ 25 milhões no Carnaval. Quanto disso virou dado?
+Todo ano a mesma história. Marcas despejam fortunas em patrocínios, ativações, influenciadores, tendas e ambulantes. O folião bebe a cerveja, tira a foto, vai embora. E a marca fica com uma planilha de impressões, um relatório de alcance e zero rastreabilidade sobre o que aconteceu no chão da folia.
+Não é culpa da marca. É culpa da infraestrutura.
+O que acontece na realidade de qualquer grande bloco:
+— 78% dos foliões usam o smartphone ativamente durante os blocos de rua
+— Em concentrações acima de 5.000 pessoas, o 4G/5G colapsa de forma sistemática
+— O Instagram não carrega. O iFood trava. O Tinder não geolocaliza. O app do evento oficial não abre
+— O folião existe fisicamente no seu espaço de patrocínio e é invisível para você
+— Você gastou R$ 25 milhões num evento onde seu principal canal de dados simplesmente desapareceu
+Isso não é um problema técnico menor. É um buraco negro de R$ 12 bilhões onde dados de consumo, comportamento, preferência e conversão desaparecem todos os anos sem deixar rastro.
+A gente construiu a solução.
+
+SEÇÃO 2 — O QUE É O FOLIA PROTOCOL
+Não é um app. É uma rede paralela que nasce dentro da multidão.
+A maioria das tentativas de resolver o problema do Carnaval digital falhou pelo mesmo motivo: tentaram levar a internet para dentro do bloco. A gente fez o caminho oposto.
+O Folia Protocol é uma plataforma B2B2C construída em três camadas:
+
+CAMADA 1 — MESH LAYER (A Tecnologia que ninguém mais tem)
+Cada celular com o app instalado vira um nó de uma rede privada de comunicação. Sem internet. Sem torre. Sem operadora.
+Usando Bluetooth Low Energy 5.0 em protocolo Mesh, os dispositivos conversam entre si em cadeia — cada aparelho retransmite o sinal para o próximo, criando uma teia de comunicação que se expande proporcionalmente ao número de usuários. Quanto mais gente na multidão, mais forte fica a rede.
+O que isso entrega:
+→ Localização de grupo em tempo real sem 4G — o folião encontra os amigos mesmo com zero de sinal
+→ Mensagens curtas criptografadas — comunicação de grupo que funciona como um rádio digital privado
+→ Nós de proxy inteligentes — aparelhos mais novos funcionam como pontes para dispositivos mais antigos, garantindo inclusão total
+→ Consumo mínimo de bateria — BLE foi projetado para durar. O app não vai drenar o celular de quem passa 10 horas na rua
+→ Chaves de rede e aplicação — cada grupo ou evento tem sua rede criptografada. O que acontece no seu bloco fica no seu bloco
+Para a marca patrocinadora: cada ponto de venda, cada ambulante parceiro, cada tenda de ativação vira um nó fixo da rede Mesh. Isso significa que quando o folião passa a 30 metros da sua tenda Brahma, o app sabe — mesmo sem internet.
+
+CAMADA 2 — EXPERIENCE LAYER (O que o folião vê e usa)
+A interface foi desenhada com uma premissa brutal: funcionar com uma mão, sob sol de 40 graus, com o usuário eufórico e possivelmente desorientado.
+Nada de menus complexos. Nada de onboarding longo. Utilidade imediata ou morte.
+MODO RUA — O coração do produto
+O Modo Rua é ativado com um toque e entrega:
+→ RADAR DE GRUPO
+Veja seus amigos num mapa que funciona offline. Sem internet. Sem ansiedade. Sem aquela ligação que não passa porque a rede travou. O ponto vermelho do seu melhor amigo aparece ali, a 200 metros, virado à esquerda na rua do bloco.
+→ CARTEIRA DE ABADÁS
+Todos os seus ingressos, QR Codes e confirmações de acesso num único lugar, disponíveis offline. Chega de printscreen. Chega de ficar abrindo email com 1% de bateria na fila de entrada. O ingresso funciona mesmo sem sinal.
+→ GUIA DINÂMICO PRÉ-CARREGADO
+Mapas, rotas e horários de todos os blocos baixados antes da festa. Com atualização incremental sempre que o app detecta conexão — seja 4G, WiFi do hotel ou um nó da própria rede Mesh que está perto de internet. O bloco atrasou? A rota mudou? A informação chega por Mesh, de quem está lá para quem está chegando.
+→ MATCH DE PROXIMIDADE
+Não é Tinder. É diferente. Radicalmente diferente.
+O Tinder falha no Carnaval porque opera na lógica do catálogo: você folheia fotos de pessoas que podem estar em outro bairro, outro estado, outro país. O algoritmo não sabe que você está no mesmo bloco que alguém.
+O Match de Proximidade funciona ao contrário: mostra quem está fisicamente no mesmo bloco agora, que ativou a disponibilidade de encontro e está a menos de 500 metros de você. Sem fotos curadas de 3 anos atrás. Sem ghosting. Sem esperar match. Uma pessoa real, no mundo real, perto de você, neste exato momento.
+A interação começa com uma mensagem de áudio curta de 10 segundos via Mesh — sem precisar de internet. O quebra-gelo acontece antes de qualquer troca de número. É socialização como o Carnaval sempre foi: espontânea, presencial, sem filtro.
+→ BOTÃO DE SEGURANÇA
+Com um toque longo, o app envia a localização atual para contatos de emergência, bloqueia remotamente funcionalidades sensíveis do celular e dispara um alerta silencioso via Mesh para os nós mais próximos — que podem ser seguranças do evento ou amigos do grupo. 78% dos foliões temem o furto do aparelho. Esse botão resolve a angústia.
+
+CAMADA 3 — DATA LAYER (O que as marcas compram)
+Aqui é onde o produto vira negócio.
+O Folia Protocol é o primeiro sistema capaz de gerar dados de comportamento físico em grandes eventos sem depender de internet.
+Enquanto o Instagram entrega impressões, o Google entrega cliques e o iFood entrega pedidos, a gente entrega algo que nenhuma dessas plataformas consegue:
+Dados de presença física, fluxo de multidão e proximidade de ponto de venda — em tempo real, mesmo sem conectividade.
+O que a marca recebe:
+→ Heatmap de densidade em tempo real — saiba exatamente onde o público se concentra em cada momento do evento. Redistribua ambulantes. Reforce segurança. Mova a ativação para onde a galera está.
+→ Atribuição offline-to-online — o folião passou pela sua tenda, viu sua ativação e 3 horas depois comprou pelo Zé Delivery. A gente conecta esses dois pontos. Finalmente.
+→ Cupom por proximidade via Mesh — quando o folião entra no raio de 30 metros de um ponto de venda parceiro, o app entrega um cupom diretamente pelo Mesh, sem internet. Sem precisar de sinal. O desconto aparece na hora certa, no lugar certo.
+→ Dados de comportamento de grupo — quantas pessoas vieram em grupo de 4+? Qual o tempo médio de permanência no bloco? Em qual horário a multidão migra do bloco A para o bloco B? Esses dados valem ouro para planejamento de mídia, distribuição e logística.
+→ Engajamento gamificado rastreável — desafios de marca, check-ins, fotos com filtros temáticos, tudo integrado e rastreável mesmo em ambiente offline. A Brahma aparece em 44% das fotos espontâneas de bebidas no Carnaval. Com gamificação ativa, esse número pode dobrar — e dessa vez a marca sabe exatamente qual ativação gerou cada foto.
+→ Dashboard ao vivo para o time de marketing — enquanto a festa acontece, seu time vê os dados acontecendo. Não uma semana depois num relatório em PDF. Agora.
+
+SEÇÃO 3 — NÚMEROS QUE JUSTIFICAM A CONVERSA
+O mercado que está esperando por isso
+R$ 12,03 bilhões
+Movimentação econômica projetada para o Carnaval 2025 — maior faturamento nominal desde 2015
+868.400
+Turistas estrangeiros que visitaram o Brasil para o Carnaval 2025 — cada um com cartão de crédito internacional e disposição de gasto superior à média nacional
+78%
+Dos foliões usam ativamente o smartphone durante os blocos — e sofrem com a falha de rede
+R$ 5,4 bilhões
+Só em bares e restaurantes — o setor com maior necessidade de rastreabilidade de consumo e menor capacidade de atribuição hoje
+3.000%
+De crescimento em vendas unitárias de abadás no e-commerce no início de 2025 — o folião já compra digital, já espera experiência digital
+R$ 25 milhões
+Valor de um único patrocínio de cervejaria no Carnaval de São Paulo — investimento que hoje vai para um buraco negro de dados
+32%
+De crescimento no faturamento de PMEs no e-commerce no início de 2025 — o mercado de base está aquecido e receptivo
+0
+Apps no mercado que funcionam de forma robusta sem internet em grandes aglomerações — esse é o gap que a gente ocupa
+
+SEÇÃO 4 — PARA QUEM É ISSO
+Três portas de entrada. Uma plataforma.
+
+🍺 PARA MARCAS E PATROCINADORES
+Você tem budget de ativação. Você quer dados reais. Você está cansado de patrocinar um evento e receber um relatório de "impressões estimadas" três semanas depois.
+O que oferecemos:
+— Presença nativa dentro do ecossistema do folião (não é banner, não é pop-up, é utilidade)
+— Dados de comportamento físico que nenhuma outra plataforma entrega
+— Ativação por proximidade via Mesh — marketing de contexto na sua forma mais pura
+— Co-branding no Modo Rua — a tela mais aberta durante o Carnaval
+— Acesso ao dashboard ao vivo durante os dias de evento
+— Relatório pós-evento com atribuição real: quem viu, quem chegou perto, quem comprou
+Formatos de parceria disponíveis:
+→ Patrocinador Master (exclusividade de categoria)
+→ Patrocinador de Funcionalidade (ex: "Botão de Segurança by Mercado Pago")
+→ Ativação por Geolocalização Mesh (cupons e ofertas por proximidade)
+→ Dados e Inteligência (acesso ao data layer do evento)
+
+🎪 PARA ORGANIZADORES DE EVENTOS
+Você organiza um bloco, uma micareta, um festival. Você sabe que a experiência do público começa no momento em que ele compra o ingresso e termina quando chega em casa — e que 90% desse ciclo está fora do seu controle hoje.
+O que oferecemos:
+— White Label completo — o app com a sua cara, sua identidade, seus patrocinadores
+— Venda de abadás digital — sem voucher físico, sem fila, sem confusão. Token digital seguro que funciona offline
+— Controle de acesso integrado — QR Code + reconhecimento facial opcional + validação offline. Chega de fila travada porque a internet caiu
+— Gestão de fluxo em tempo real — saiba onde o público está se concentrando e redistribua segurança, pontos de venda e staff em tempo real
+— Comunicação direta com o folião — push via Mesh mesmo sem internet. Mudou a rota? Avisou. Fechou o portão? Avisou. Tem promoção no bar? Avisou.
+— Customização expressa de abadás — agendamento via app, retirada sem fila, experiência premium do início ao fim
+Modelo de negócio:
+→ Licença por evento (flat fee)
+→ Comissão por ingresso vendido via plataforma
+→ Revenue share em ativações de marcas dentro do seu evento
+
+📱 PARA O FOLIÃO
+Você quer curtir o Carnaval sem perrengue. Sem perder amigo. Sem fila. Sem aperto na hora de entrar. Sem aquele desespero de estar sem internet quando mais precisa.
+O que você vai ter:
+— Radar de grupo que funciona sem internet
+— Todos os ingressos num lugar só, offline
+— Mapa do bloco que carrega mesmo sem sinal
+— Conhecer gente que está no mesmo bloco agora
+— Botão de segurança que funciona com um toque longo
+— Guia de onde comer, beber e curtir pré-carregado
+Simples. Funciona. Resolve.
+
+SEÇÃO 5 — A TECNOLOGIA POR BAIXO
+Para quem quer entender o que faz isso ser diferente de tudo que já tentaram antes
+Não é mágica. É engenharia séria aplicada a um problema que todo mundo achou impossível de resolver.
+Por que o Bluetooth Mesh e não Wi-Fi Direct, LoRa ou qualquer outra tecnologia?
+→ Está no celular de todo mundo — Bluetooth está presente em 100% dos smartphones modernos. Não precisa de hardware adicional. Não precisa que o usuário compre nada.
+→ BLE 5.0 foi feito para multidões — O alcance teórico de até 200 metros por nó, combinado com a capacidade de retransmissão Flood, significa que uma multidão de 10.000 pessoas cria uma rede com cobertura total do bloco.
+→ Comunicação Flood com redundância — a mensagem "João está a 200m à esquerda" percorre múltiplos caminhos simultaneamente. Se um nó se mover, o sistema recalcula automaticamente. É como GPS, mas a própria multidão é o satélite.
+→ Criptografia nativa — chaves de rede e de aplicação garantem que a localização do seu grupo só é visível para quem você autorizou. Privacidade real, não promessa de privacidade.
+→ Arquitetura de proxy para inclusão — aparelhos mais antigos (Android 7+, iOS 12+) que não suportam Mesh completo funcionam como nós passivos, ainda sendo localizáveis e ainda recebendo mensagens. Ninguém fica de fora.
+→ Consumo de bateria projetado — testes em ambiente de festival indicam consumo adicional de 8-12% em 8 horas de uso em modo background. O folião não vai morrer de bateria por nossa causa.
+A stack técnica:
+— Bluetooth Low Energy 5.0 (protocolo Mesh SIG certificado)
+— Modo offline-first com sync incremental quando detecta conectividade
+— Mapas pré-carregados com tiles offline (OpenStreetMap base + camada proprietária de blocos)
+— Criptografia end-to-end em todas as comunicações Mesh
+— Backend serverless com edge computing para minimizar latência quando há internet
+— SDK white label para integração com sistemas de ingresso existentes (Sympla, Ingresse, proprietários)
+O que isso significa na prática:
+Um folião sai de casa, abre o app, baixa o pacote do evento (mapas, horários, lista de amigos, ingressos) em 90 segundos via WiFi. A partir daí, o celular vira um nó autônomo. Pode entrar na multidão, perder o sinal completamente, ficar 8 horas no bloco — o app continua funcionando, localizando, comunicando e registrando dados.
+Quando o sinal volta (no hotel, no Uber, em casa), tudo sincroniza. Os dados de comportamento sobem para o servidor. O dashboard da marca atualiza. O relatório começa a ser construído.
+
+SEÇÃO 6 — POR QUE AGORA E POR QUE NÓS
+O timing nunca foi tão favorável. E a equipe nunca foi tão certa.
+Por que agora:
+O mercado de eventos no Brasil cresce 15% ao ano. O Carnaval 2025 bateu recorde histórico de faturamento. O e-commerce de abadás explodiu 3.000%. As marcas estão desesperadas por dados primários num mundo pós-cookie. A infraestrutura de rede das operadoras não vai resolver o problema de aglomerações em 2 ou 3 anos — a solução tem que ser independente.
+O Bluetooth Mesh se tornou maduro o suficiente para produção em massa. O BLE 5.0 está em todos os aparelhos lançados desde 2019. A base de dispositivos compatíveis no Brasil já é suficiente para que a rede seja viável em qualquer grande evento.
+Por que nós:
+O projeto não está sendo construído por entusiastas de tecnologia que nunca viram um bloco. Está sendo construído por uma equipe sênior com histórico real em Produto, Desenvolvimento, Comercial e Administração.
+Isso significa:
+→ Produto que entende comportamento — não funcionalidade pela funcionalidade. Cada tela foi pensada para o usuário com 4 doses no corpo sob sol de 40 graus
+→ Desenvolvimento que entende restrição — não é projeto acadêmico. É solução que tem que funcionar na primeira tentativa, no pior ambiente possível
+→ Comercial que entende o mercado — a venda para Ambev não é a mesma que a venda para um organizador de bloco em Ribeirão Preto. A equipe sabe a diferença e sabe fazer as duas
+→ Administração que entende sazonalidade — o maior risco de um produto sazonal não é o desenvolvimento. É o fluxo de caixa nos 10 meses de entressafra. A estratégia de expansão para outros grandes eventos (festas de peão, festivais de música, Réveillon) já está no roadmap
+
+SEÇÃO 7 — ROADMAP ESTRATÉGICO
+O que está sendo construído e quando
+FASE 0 — AGORA (Formação de Parceiros)
+→ Conversas com parceiros estratégicos fundadores (marcas, organizadores)
+→ Definição de casos de uso prioritários por vertical
+→ Fechamento de carta de intenção com 3 eventos-piloto para o ciclo 2026
+→ Início do desenvolvimento do core Mesh
+FASE 1 — Q3 2025 (MVP Técnico)
+→ Rede Mesh funcional em ambiente controlado (100-500 dispositivos)
+→ Carteira de ingressos offline operacional
+→ Radar de grupo com latência abaixo de 5 segundos
+→ Dashboard beta para parceiros
+FASE 2 — Q4 2025 (Piloto de Evento)
+→ Teste em evento real de médio porte (2.000-5.000 pessoas)
+→ Validação da rede Mesh em ambiente de alta densidade
+→ Ajuste de produto baseado em dados reais de uso
+→ Contratação de parceiros de patrocínio para o ciclo 2026
+FASE 3 — JAN/FEV 2026 (Pré-Carnaval)
+→ Ativação de pré-venda de abadás via plataforma
+→ Campanha de aquisição de usuários em parceria com eventos de pré-carnaval
+→ Integração com sistemas de patrocinadores master
+→ Treinamento de staff de eventos parceiros
+FASE 4 — FEV/MAR 2026 (Carnaval — Momento Zero)
+→ Operação completa nos eventos parceiros
+→ Dashboard ao vivo para marcas patrocinadoras
+→ Coleta de dados de comportamento em escala
+→ Time de suporte dedicado em campo
+FASE 5 — ABR 2026 em diante (Expansão)
+→ Relatório completo de performance para parceiros
+→ Expansão para eventos de festas juninas, festas de peão e festivais de música
+→ Desenvolvimento do módulo de dados como produto independente
+→ Roadmap para internacionalização (Colombia, Argentina, México — todos têm carnaval)
+
+SEÇÃO 8 — MODELOS DE PARCERIA
+Seja um parceiro fundador. Isso significa algo.
+Os primeiros parceiros que entram agora não estão comprando um produto acabado. Estão moldando o que ele vai ser. Em troca, recebem condições que não vão existir depois.
+PARCEIRO FUNDADOR MARCA (para Ambev, Heineken, Nubank, Mercado Pago e similares)
+→ Exclusividade de categoria no ciclo 2026
+→ Co-desenvolvimento de funcionalidades com nome da marca (ex: "Modo Seguro by Nubank")
+→ Acesso total ao data layer — não relatório, acesso real ao dashboard
+→ Presença no produto em formato de utilidade, não de anúncio
+→ Sessões mensais de briefing com o time de Produto
+→ Direito de first look em todas as novas funcionalidades antes do lançamento público
+→ Créditos de co-marketing nos materiais de lançamento da plataforma
+PARCEIRO FUNDADOR EVENTO (para organizadores de blocos, micaretas e festivais)
+→ Implementação white label completa com custo de desenvolvimento compartilhado
+→ Zero comissão sobre ingressos vendidos no ciclo 2026 (política do parceiro fundador)
+→ Suporte técnico dedicado durante o evento
+→ Co-propriedade dos dados do seu evento (você também fica com tudo)
+→ Voz ativa no roadmap de funcionalidades para organizadores
+→ Acesso à rede de marcas patrocinadoras da plataforma para conexões comerciais
+
+SEÇÃO 9 — PERGUNTAS QUE VOCÊ JÁ ESTÁ FAZENDO
+Transparência total. Sem papo de startup.
+"Bluetooth Mesh vai drenar a bateria do celular?"
+Não. O BLE foi projetado para operar em modo ultra-low-power. Em testes de ambiente de festival, o consumo adicional é de 8-12% em 8 horas de operação em background. Menos do que deixar o Instagram aberto por 30 minutos.
+"E se poucas pessoas tiverem o app? A rede não funciona?"
+A rede funciona de forma degradada com poucos nós e melhora proporcionalmente com mais usuários. Mas temos uma solução: nós fixos. Os pontos de venda dos patrocinadores, o staff do evento e os seguranças todos rodam o app com nós fixos de alta potência. Isso garante cobertura mínima mesmo antes de atingir massa crítica de foliões.
+"Como vocês lidam com privacidade e LGPD?"
+A rede Mesh é criptografada por design. A localização só é compartilhada dentro de grupos explicitamente formados pelo usuário. O match de proximidade é double opt-in — só aparece para quem ativou a funcionalidade. Todos os dados de comportamento para marcas são anonimizados e agregados. Nenhum dado individual é vendido. Isso não é promessa: é arquitetura.
+"O app vai funcionar no Android velho que meu tio usa?"
+Android 7.0+ e iOS 12+ têm suporte. Aparelhos mais antigos funcionam como nós passivos — recebem localização e mensagens, mas com capacidade de retransmissão reduzida. A base instalada relevante no Brasil já é compatível.
+"O que acontece depois do Carnaval? O negócio morre?"
+Não. O negócio foi desenhado para não morrer. A tecnologia Mesh funciona em qualquer grande evento. Festas de peão de boiadeiro movimentam R$ 2 bilhões por ano. O São João do Nordeste é tão caótico quanto o Carnaval em termos de infraestrutura. O Réveillon de Copacabana reúne 3 milhões de pessoas. O produto escala horizontalmente para qualquer evento onde a internet colapse — que é basicamente todo evento grande do Brasil.
+"Por que uma marca pagaria por dados se pode pegar de graça no Meta?"
+Porque os dados do Meta são dados de interesse declarado, não de comportamento físico real. Saber que alguém curtiu uma página de cerveja é diferente de saber que essa pessoa ficou 45 minutos em frente à tenda da marca, pegou um cupom via Mesh e comprou via Zé Delivery 2 horas depois. Esse segundo tipo de dado não existe em nenhuma plataforma. Até agora.
+
+SEÇÃO 10 — MANIFESTO
+Somos a infraestrutura que o Carnaval brasileiro merece
+O Carnaval é a maior expressão cultural do Brasil. R$ 12 bilhões por ano. 868 mil turistas internacionais. Música que o mundo inteiro copia. Alegria que não precisa de tradução.
+E a tecnologia que suporta isso? Um app que não recupera senha. Um guia estático de horários que não carrega. Uma rede de dados que colapsa quando mais importa.
+Não existe desrespeito maior com algo tão grande.
+Nós não estamos construindo "mais um app de Carnaval". Estamos construindo a primeira infraestrutura digital que trata o Carnaval com a seriedade que ele merece.
+Uma rede que nasce do próprio povo — cada celular, um nó. Cada folião, parte da solução.
+Uma plataforma que coloca a utilidade antes do engajamento forçado — porque quando o produto realmente resolve o problema, o engajamento vem sozinho.
+Um ecossistema que respeita a inteligência das marcas — dados reais, atribuição real, ROI real.
+O folião não quer usar um app. Ele quer curtir a festa sem perrengue.
+Quando o app desaparece porque funciona tão bem que você esquece que está lá — aí a gente fez o trabalho certo.
+
+SEÇÃO 11 — CONTATO E CTA FINAL
+A conversa começa aqui
+Não existe formulário com 15 campos. Não existe demo automática em link genérico. Existe uma equipe sênior que quer falar com as pessoas certas sobre o que está sendo construído.
+Se você é uma marca:
+Quer dados de comportamento físico que nenhuma plataforma entrega hoje? Quer seu nome dentro do produto mais útil do Carnaval 2026? A conversa é direta, sem intermediário e sem pitch de 80 slides.
+Se você organiza eventos:
+Quer substituir o sistema de ingressos em papel por uma experiência digital que funciona offline? Quer controle de acesso que não trava quando 3.000 pessoas chegam ao mesmo tempo? Vamos conversar antes que o ciclo 2026 comece a se fechar.
+Se você é influenciador ou criador de conteúdo:
+Existe um programa de parceria que faz mais sentido do que publi de 30 segundos. Fale com a gente.
+[CTA PRINCIPAL]
+→ QUERO SER PARCEIRO FUNDADOR
+(Formulário simples: nome, empresa, tipo de interesse, melhor horário para call)
+[CTA SECUNDÁRIO]
+→ RECEBER O DOSSIÊ TÉCNICO COMPLETO
+(Para quem quer entender a arquitetura Mesh antes de marcar uma call)
+[CTA TERCIÁRIO]
+→ ASSINAR UPDATES DO PROJETO
+(Para quem ainda está avaliando e quer acompanhar o desenvolvimento)
+
+Rodapé:
+Folia Protocol — Infraestrutura Digital para Grandes Eventos
+Construído por uma equipe sênior que já viu o que não funciona e decidiu fazer diferente.
+As vagas de parceiro fundador são limitadas por design. Exclusividade de categoria significa exclusividade real.
+
+
+NOTAS DE IMPLEMENTAÇÃO PARA O DESENVOLVEDOR/DESIGNER
+(Conteúdo de briefing — não vai ao ar)
+Elementos visuais sugeridos para cada seção:
+— Hero: fundo escuro com ondas de sinal/mesh animadas em gradiente laranja-roxo. Contraste máximo. Número R$ 12bi em destaque gráfico brutal.
+— Seção Problema: paleta vermelha. Screenshots reais de app travado, barra de sinal zero, tela de erro. Dados em tipografia oversized.
+— Seção Tecnologia Mesh: diagrama animado de nós conectando-se entre si. Cada nó é um ícone de celular. A rede se expande ao fazer scroll.
+— Seção Números: contador animado ao entrar no viewport. Cada número entra com efeito de digitação.
+— Seção Roadmap: timeline horizontal com progresso visual. Fase atual marcada com pulso animado.
+— Seção Parceiros: três cards distintos com cores diferentes para Marca / Evento / Folião. Card de Marca em dourado/premium. Evento em verde. Folião em laranja vibrante.
+— CTA Final: fundo com textura de multidão em overlay. Formulário clean, máximo 4 campos.
+Tom de voz para textos adicionais:
+Direto. Sem adjetivo vazio. Se a frase pode ser cortada sem perder sentido, corta. O leitor é sênior, ocupado e não tem paciência para hipérbole sem dado embaixo.

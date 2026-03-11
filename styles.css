@@ -1,0 +1,374 @@
+:root {
+  --bg: #0b0a14;
+  --surface: #151327;
+  --surface-2: #1f1a38;
+  --text: #f4f1ff;
+  --muted: #b5adc9;
+  --primary: #ff6d2d;
+  --secondary: #8f52ff;
+  --line: #2c2642;
+}
+
+@font-face {
+  font-family: "BDSupper";
+  src: url("./assets/fonts/BDSupperRegular.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "BDSupper";
+  src: url("./assets/fonts/BDSupperBold.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "BDSupper", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  scroll-behavior: smooth;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.hero {
+  position: relative;
+  min-height: 92vh;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(130deg, rgba(11, 10, 20, 0.85), rgba(19, 13, 33, 0.7)), url("./assets/images/2026/bg-banner.png") center/cover no-repeat;
+  z-index: 0;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: auto -5% -20% auto;
+  width: 55%;
+  aspect-ratio: 1/1;
+  background: radial-gradient(circle at center, rgba(143, 82, 255, 0.35), transparent 65%);
+  pointer-events: none;
+}
+
+.nav {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.brand-logo {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 56px 0 84px;
+}
+
+.badge {
+  display: inline-flex;
+  padding: 8px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.2);
+  font-size: 0.92rem;
+}
+
+h1 {
+  max-width: 900px;
+  font-size: clamp(2rem, 4vw, 4rem);
+  line-height: 1.06;
+  margin: 18px 0 12px;
+}
+
+h2 {
+  margin: 0 0 14px;
+  font-size: clamp(1.6rem, 2.6vw, 2.5rem);
+  line-height: 1.1;
+}
+
+h3 {
+  margin: 0 0 10px;
+  font-size: 1.26rem;
+}
+
+.subtitle,
+.lead {
+  color: var(--muted);
+  font-size: clamp(1rem, 1.5vw, 1.2rem);
+  line-height: 1.55;
+  max-width: 840px;
+}
+
+.hero-cta {
+  margin-top: 28px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-weight: 700;
+  border: 1px solid transparent;
+  padding: 12px 18px;
+  transition: 0.2s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(100deg, var(--primary), #ff9b3d);
+  color: #220f06;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+}
+
+.btn-ghost {
+  border-color: rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.btn-outline {
+  border-color: rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.kpis {
+  margin-top: 44px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.kpis div {
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.23);
+}
+
+.kpis strong {
+  display: block;
+  font-size: 1.5rem;
+}
+
+.kpis span {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.section {
+  padding: 78px 0;
+}
+
+.section-dark {
+  background: linear-gradient(180deg, #120f21, #0f0d1a);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.section-accent {
+  background: linear-gradient(120deg, rgba(255, 109, 45, 0.15), rgba(143, 82, 255, 0.15));
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.section-contact {
+  background: linear-gradient(180deg, #100d1e, #0b0a14);
+  border-top: 1px solid var(--line);
+}
+
+.grid {
+  display: grid;
+  gap: 14px;
+}
+
+.grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.card p {
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.55;
+}
+
+.card ul {
+  margin: 12px 0 0;
+  padding-left: 18px;
+  color: var(--muted);
+  display: grid;
+  gap: 8px;
+}
+
+.card-dark {
+  background: var(--surface-2);
+}
+
+.pricing .plan {
+  color: #ffce7b;
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.text-link {
+  display: inline-block;
+  margin-top: 14px;
+  color: #ffc694;
+  font-weight: 700;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.timeline {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.timeline li {
+  border-left: 3px solid rgba(255, 196, 130, 0.7);
+  padding: 10px 12px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  color: var(--muted);
+}
+
+.mock img {
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.logo-grid {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.logo-grid img {
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.03);
+  height: 72px;
+  object-fit: contain;
+}
+
+.form {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px;
+  display: grid;
+  gap: 12px;
+}
+
+.form label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.94rem;
+  color: var(--muted);
+}
+
+.form input,
+.form select {
+  height: 44px;
+  border-radius: 10px;
+  border: 1px solid #3a3256;
+  background: #0f0d1b;
+  color: var(--text);
+  padding: 0 12px;
+}
+
+.footer {
+  border-top: 1px solid var(--line);
+  padding: 18px 0 28px;
+}
+
+.footer p {
+  margin: 4px 0;
+  color: #9186b0;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 900px) {
+  .grid.three,
+  .split,
+  .logo-grid,
+  .kpis {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-bg {
+    background: linear-gradient(130deg, rgba(11, 10, 20, 0.88), rgba(19, 13, 33, 0.72)), url("./assets/images/2026/bg-banner--mobile.png") center/cover no-repeat;
+  }
+
+  .nav {
+    gap: 12px;
+  }
+
+  .brand span {
+    font-size: 0.95rem;
+  }
+}
